@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "code1.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "\"Sudheer Pal\"",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "mongodb": "^7.2.0",
+    "nodemon": "^3.1.14"
+  },
+  "description": ""
+}
